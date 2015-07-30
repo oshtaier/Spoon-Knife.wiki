@@ -3,8 +3,16 @@ Welcome to the Spoon-Knife wiki!
 
 | Method        | Fix payload   | Fix path      | Transform to search |
 | ------------- | ------------- | ------------- | ------------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell        |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell        |
+| ActivationKey.add_subscriptions  | Content Cell  | Content Cell  | Content Cell        |
+| ActivationKey.content_override  | Content Cell  | Content Cell  | Content Cell        |
+| ActivationKey.content_override  | Content Cell  | Content Cell  | Content Cell        |
+| ActivationKey.content_override  | Content Cell  | Content Cell  | Content Cell        |
+| ActivationKey.content_override  | Content Cell  | Content Cell  | Content Cell        |
+| ActivationKey.content_override  | Content Cell  | Content Cell  | Content Cell        |
+| ActivationKey.content_override  | Content Cell  | Content Cell  | Content Cell        |
+| ActivationKey.content_override  | Content Cell  | Content Cell  | Content Cell        |
+| ActivationKey.content_override  | Content Cell  | Content Cell  | Content Cell        |
+| ActivationKey.content_override  | Content Cell  | Content Cell  | Content Cell        |
 
 
 
