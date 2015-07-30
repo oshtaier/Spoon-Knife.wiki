@@ -4,8 +4,8 @@ Welcome to the Spoon-Knife wiki!
 | Method        | Fix payload   | Fix path      | Transform to search |
 | ------------- | ------------- | ------------- | ------------------- |
 | ActivationKey.add_subscriptions  | Done  | Not needed  | Not needed        |
-| ActivationKey.content_override  | Content Cell  | Content Cell  | Content Cell        |
-| AbstractDockerContainer.power  | Content Cell  | Content Cell  | Content Cell        |
+| ActivationKey.content_override  | Done  | Not needed  | Not needed        |
+| AbstractDockerContainer.power  | Done  | Already using best one  | Not needed        |
 | AbstractDockerContainer.logs  | Content Cell  | Content Cell  | Content Cell        |
 | ContentViewVersion.promote  | Content Cell  | Content Cell  | Content Cell        |
 | ContentView.publish  | Content Cell  | Content Cell  | Content Cell        |
