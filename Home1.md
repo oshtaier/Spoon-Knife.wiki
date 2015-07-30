@@ -8,10 +8,10 @@ Welcome to the Spoon-Knife wiki!
 | AbstractDockerContainer.power  | Done  | Already using best one  | Not needed        |
 | AbstractDockerContainer.logs  | Done  | Already using best one  | Not needed        |
 | ContentViewVersion.promote  | Done  | Not needed  | Not needed        |
-| ContentView.publish  | Content Cell  | Content Cell  | Content Cell        |
-| ContentView.set_repository_ids  | Content Cell  | Content Cell  | Content Cell        |
-| ContentView.available_puppet_modules  | Content Cell  | Content Cell  | Content Cell        |
-| ContentView.add_puppet_module  | Content Cell  | Content Cell  | Content Cell        |
+| ContentView.publish  | Done  | Not needed  | Not needed        |
+| ContentView.set_repository_ids  | Done  | Seems good enough  | Not needed        |
+| ContentView.available_puppet_modules  | Not needed  | Not needed  | Not needed        |
+| ContentView.add_puppet_module  | Done  | Doesn't make sense to create module like 'Content view puppet modules' as it will make   | Content Cell        |
 | ContentView.copy  | Content Cell  | Content Cell  | Content Cell        |
 | ForemanTask.poll  | Content Cell  | Content Cell  | Content Cell        |
 | Organization.subscriptions  | Content Cell  | Content Cell  | Content Cell        |
