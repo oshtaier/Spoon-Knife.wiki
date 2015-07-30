@@ -1,8 +1,8 @@
 Welcome to the Spoon-Knife wiki!
 
 
-| Method        | Fix payload   | Fix path      | Transform to search |
-| ------------- | ------------- | ------------- | ------------------- |
+| Method    | Fix payload   | Fix path      | Transform to search |
+| --------- | ------------- | ------------- | ------------------- |
 | ActivationKey.add_subscriptions  | Done  | Not needed  | Not needed        |
 | ActivationKey.content_override  | Done  | Not needed  | Not needed        |
 | AbstractDockerContainer.power  | Done  | Already using best one  | Not needed        |
