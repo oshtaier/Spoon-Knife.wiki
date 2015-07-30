@@ -3,7 +3,7 @@ Welcome to the Spoon-Knife wiki!
 
 | Method        | Fix payload   | Fix path      | Transform to search |
 | ------------- | ------------- | ------------- | ------------------- |
-| ActivationKey.add_subscriptions  | Content Cell  | Content Cell  | Content Cell        |
+| ActivationKey.add_subscriptions  | Done  | Not needed  | Not needed        |
 | ActivationKey.content_override  | Content Cell  | Content Cell  | Content Cell        |
 | AbstractDockerContainer.power  | Content Cell  | Content Cell  | Content Cell        |
 | AbstractDockerContainer.logs  | Content Cell  | Content Cell  | Content Cell        |
