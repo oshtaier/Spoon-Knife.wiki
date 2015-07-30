@@ -19,7 +19,7 @@ Welcome to the Spoon-Knife wiki!
 | Organization.delete_manifest  | Content Cell  | Content Cell  | Content Cell        |
 | Organization.refresh_manifest  | Content Cell  | Content Cell  | Content Cell        |
 | Organization.sync_plan  | Content Cell  | Content Cell  | Content Cell        |
-| Organization.list_rhproducts  | Content Cell  | Content Cell  | Content Cell        |
+| Organization.list_rhproducts  | Should be removed entirely  | Should be removed entirely  | Done        |
 
 
 
