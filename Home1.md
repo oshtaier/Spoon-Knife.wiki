@@ -6,8 +6,8 @@ Welcome to the Spoon-Knife wiki!
 | ActivationKey.add_subscriptions  | Done  | Not needed  | Not needed        |
 | ActivationKey.content_override  | Done  | Not needed  | Not needed        |
 | AbstractDockerContainer.power  | Done  | Already using best one  | Not needed        |
-| AbstractDockerContainer.logs  | Content Cell  | Content Cell  | Content Cell        |
-| ContentViewVersion.promote  | Content Cell  | Content Cell  | Content Cell        |
+| AbstractDockerContainer.logs  | Done  | Already using best one  | Not needed        |
+| ContentViewVersion.promote  | Done  | Not needed  | Not needed        |
 | ContentView.publish  | Content Cell  | Content Cell  | Content Cell        |
 | ContentView.set_repository_ids  | Content Cell  | Content Cell  | Content Cell        |
 | ContentView.available_puppet_modules  | Content Cell  | Content Cell  | Content Cell        |
